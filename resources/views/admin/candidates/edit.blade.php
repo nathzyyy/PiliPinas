@@ -1,8 +1,11 @@
-@extends('layouts.app')
+@extends('layouts.admin')
+
+@section('page-title', 'Edit Candidate')
+@section('page-description', 'Update candidate information')
 
 @section('content')
 <div class="max-w-3xl px-4 py-8 mx-auto">
-    <h1 class="mb-8 text-3xl font-bold text-gray-900">Edit Candidate</h1>
+
 
     <form action="{{ route('admin.candidates.update', $candidate) }}" method="POST" enctype="multipart/form-data" class="p-8 bg-white shadow-md rounded-xl">
         @csrf

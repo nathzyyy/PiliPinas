@@ -1,13 +1,17 @@
-@extends('layouts.app')
+@extends('layouts.admin')
+
+@section('page-title', 'Manage Candidates')
+@section('page-description', 'View and manage all election candidates')
 
 @section('content')
 <div class="px-4 py-8 mx-auto max-w-7xl">
-    <div class="flex items-center justify-between mb-8">
-        <h1 class="text-3xl font-bold text-gray-900">Manage Candidates</h1>
+    <div class="flex justify-end mb-4">
         <a href="{{ route('admin.candidates.create') }}" class="px-6 py-3 text-white transition bg-blue-600 rounded-lg hover:bg-blue-700">
             + Add New Candidate
         </a>
     </div>
+
+    
 
     @if(session('success'))
         <div class="px-4 py-3 mb-4 text-green-700 bg-green-100 border border-green-400 rounded">

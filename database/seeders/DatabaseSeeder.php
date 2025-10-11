@@ -26,6 +26,9 @@ class DatabaseSeeder extends Seeder
         ]);
 
         // Seed candidates
-        $this->call(CandidateSeeder::class);
+         $this->call([
+        CandidateSeeder::class,
+        ForumCategorySeeder::class,
+    ]);
     }
 }
